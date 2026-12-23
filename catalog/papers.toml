@@ -46,3 +46,158 @@ title = "Coarsening and summaries"
 [[family]]
 id = 4
 title = "Compression"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Spanners and distance oracles
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "althofer1993"
+family = 1
+order = 1
+authors = "Althöfer, Das, Dobkin, Joseph, Soares"
+year = "1993"
+title = "On sparse spanners of weighted graphs"
+url = "https://doi.org/10.1007/bf02189308"
+kind = "theory"
+root = "Althofer1993"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "kortsarz1994"
+family = 1
+order = 2
+authors = "Kortsarz, Peleg"
+year = "1994"
+title = "Generating Sparse 2-Spanners"
+url = "https://doi.org/10.1006/jagm.1994.1032"
+kind = "theory+algorithm"
+root = "Kortsarz1994"
+status = "todo"
+
+[[paper]]
+id = "thorup2005"
+family = 1
+order = 3
+authors = "Thorup, Zwick"
+year = "2005"
+title = "Approximate distance oracles"
+url = "https://doi.org/10.1145/1044731.1044732"
+kind = "theory+algorithm"
+root = "Thorup2005"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Backbones
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "serrano2009"
+family = 2
+order = 1
+authors = "Serrano, Boguñá, Vespignani"
+year = "2009"
+title = "Extracting the multiscale backbone of complex weighted networks"
+url = "https://doi.org/10.1073/pnas.0808904106"
+kind = "method"
+root = "Serrano2009"
+status = "todo"
+starred = true
+
+# ---------------------------------------------------------------------------------------------
+# 3. Coarsening and summaries
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "navlakha2008"
+family = 3
+order = 1
+authors = "Navlakha, Rastogi, Shrivastava"
+year = "2008"
+title = "Graph summarization with bounded error"
+url = "https://doi.org/10.1145/1376616.1376661"
+kind = "theory+algorithm"
+root = "Navlakha2008"
+status = "todo"
+note = "In the 2008 ACM SIGMOD International Conference on Management of Data (SIGMOD 2008), pp. 419-432."
+
+[[paper]]
+id = "lefevre2010"
+family = 3
+order = 2
+authors = "LeFevre, Terzi"
+year = "2010"
+title = "GraSS: Graph Structure Summarization"
+url = "https://doi.org/10.1137/1.9781611972801.40"
+kind = "method"
+root = "Lefevre2010"
+status = "todo"
+note = "In the 2010 SIAM International Conference on Data Mining (SDM 2010), pp. 454-465."
+
+[[paper]]
+id = "riondato2017"
+family = 3
+order = 3
+authors = "Riondato, García-Soriano, Bonchi"
+year = "2017"
+title = "Graph summarization with quality guarantees"
+url = "https://doi.org/10.1007/s10618-016-0468-8"
+kind = "theory+algorithm"
+root = "Riondato2017"
+status = "todo"
+
+[[paper]]
+id = "loukas2019"
+family = 3
+order = 4
+authors = "Loukas"
+year = "2019"
+title = "Graph reduction with spectral and cut guarantees"
+url = "https://www.jmlr.org/papers/v20/18-680.html"
+kind = "theory"
+root = "Loukas2019"
+status = "todo"
+note = "Journal of Machine Learning Research 20 (2019), 1-42."
+
+# ---------------------------------------------------------------------------------------------
+# 4. Compression
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "boldi2004"
+family = 4
+order = 1
+authors = "Boldi, Vigna"
+year = "2004"
+title = "The WebGraph framework I: compression techniques"
+url = "https://doi.org/10.1145/988672.988752"
+kind = "method"
+root = "Boldi2004"
+status = "todo"
+note = "In the 13th International Conference on World Wide Web (WWW 2004), pp. 595-602."
+
+[[paper]]
+id = "chierichetti2009"
+family = 4
+order = 2
+authors = "Chierichetti, Kumar, Lattanzi, Mitzenmacher, Panconesi, Raghavan"
+year = "2009"
+title = "On compressing social networks"
+url = "https://doi.org/10.1145/1557019.1557049"
+kind = "theory"
+root = "Chierichetti2009"
+status = "todo"
+note = "In the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2009), pp. 219-228."
+
+[[paper]]
+id = "choi2012-compression"
+family = 4
+order = 3
+authors = "Choi, Szpankowski"
+year = "2012"
+title = "Compression of Graphical Structures: Fundamental Limits, Algorithms, and Experiments"
+url = "https://doi.org/10.1109/tit.2011.2173710"
+kind = "theory"
+root = "Choi2012Compression"
+status = "todo"
