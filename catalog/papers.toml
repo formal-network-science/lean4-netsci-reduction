@@ -52,9 +52,22 @@ title = "Compression"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "althofer1993"
+id = "peleg1989"
 family = 1
 order = 1
+authors = "Peleg, Schäffer"
+year = "1989"
+title = "Graph spanners"
+url = "https://doi.org/10.1002/jgt.3190130114"
+kind = "theory"
+root = "Peleg1989"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "althofer1993"
+family = 1
+order = 2
 authors = "Althöfer, Das, Dobkin, Joseph, Soares"
 year = "1993"
 title = "On sparse spanners of weighted graphs"
@@ -67,7 +80,7 @@ starred = true
 [[paper]]
 id = "kortsarz1994"
 family = 1
-order = 2
+order = 3
 authors = "Kortsarz, Peleg"
 year = "1994"
 title = "Generating Sparse 2-Spanners"
@@ -79,7 +92,7 @@ status = "todo"
 [[paper]]
 id = "thorup2005"
 family = 1
-order = 3
+order = 4
 authors = "Thorup, Zwick"
 year = "2005"
 title = "Approximate distance oracles"

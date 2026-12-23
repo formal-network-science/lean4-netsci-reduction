@@ -27,11 +27,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Spanners and distance oracles](#1-spanners-and-distance-oracles) | 3 | 0 | 0 | 0 | 3 |
+| [1. Spanners and distance oracles](#1-spanners-and-distance-oracles) | 4 | 0 | 0 | 0 | 4 |
 | [2. Backbones](#2-backbones) | 1 | 0 | 0 | 0 | 1 |
 | [3. Coarsening and summaries](#3-coarsening-and-summaries) | 4 | 0 | 0 | 0 | 4 |
 | [4. Compression](#4-compression) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **11** | **0** | **0** | **0** | **11** |
+| **All** | **12** | **0** | **0** | **0** | **12** |
 
 <!-- END catalog:summary -->
 
@@ -49,6 +49,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Spanners and distance oracles
 
+- [ ] ★ Peleg, Schäffer (1989), [Graph spanners](https://doi.org/10.1002/jgt.3190130114)
 - [ ] ★ Althöfer, Das, Dobkin, Joseph, Soares (1993), [On sparse spanners of weighted graphs](https://doi.org/10.1007/bf02189308)
 - [ ] Kortsarz, Peleg (1994), [Generating Sparse 2-Spanners](https://doi.org/10.1006/jagm.1994.1032)
 - [ ] Thorup, Zwick (2005), [Approximate distance oracles](https://doi.org/10.1145/1044731.1044732)
