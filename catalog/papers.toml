@@ -61,7 +61,8 @@ title = "Graph spanners"
 url = "https://doi.org/10.1002/jgt.3190130114"
 kind = "theory"
 root = "Peleg1989"
-status = "todo"
+status = "formalized"
+commit = "1336ebfb5bf41f9c6070e72695fcd41dcde129a7"
 starred = true
 
 [[paper]]
@@ -74,7 +75,10 @@ title = "On sparse spanners of weighted graphs"
 url = "https://doi.org/10.1007/bf02189308"
 kind = "theory"
 root = "Althofer1993"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-peleg1989", what = "Lemma 7: a graph of large girth is its own only spanner (lemma2_8)" },
+]
 starred = true
 
 [[paper]]
