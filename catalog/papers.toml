@@ -62,7 +62,7 @@ url = "https://doi.org/10.1002/jgt.3190130114"
 kind = "theory"
 root = "Peleg1989"
 status = "formalized"
-commit = "d53229096d5708ba86454c1c08037022c315a784"
+commit = "2439052730dbed0016cc9ea5316d8990ca2d045c"
 starred = true
 
 [[paper]]
